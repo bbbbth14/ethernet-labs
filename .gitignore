@@ -1,0 +1,8 @@
+*.exe
+__pycache__/
+docs/old/
+# programs built on the board
+lab3_tcp/server
+lab4_perf/bench_server
+lab5_raw_arp/arp_raw
+lab7_doip/ecu
