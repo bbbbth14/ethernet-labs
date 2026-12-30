@@ -14,7 +14,7 @@ Làm theo thứ tự. Mỗi folder có `README.md` ghi từng bước: chạy �
 
 ## Tài liệu
 
-- [docs/ethernet_flow.html](docs/ethernet_flow.html): ảnh động đường đi của gói tin, sơ đồ, giải thích về ngắt, kết quả đo, so sánh TI và Qualcomm
+- [docs/ethernet_flow.html](docs/ethernet_flow.html): ảnh động đường đi của gói tin, sơ đồ, giải thích về sk_buff và ngắt, kết quả đo, so sánh TI và Qualcomm
 
 Tải về rồi mở bằng trình duyệt, không cần mạng.
 
